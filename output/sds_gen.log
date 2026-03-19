@@ -1,0 +1,182 @@
+
+============================================================
+  SDS Generator
+  Repo     : dexcom-inc/horizon-adk  (apps/horizon-health-coach)
+  Software : SW003 Horizon Health Coach
+  Project  : dp-experimental  Location: us-central1
+  Model    : gemini-2.5-pro
+  Output   : output/SDS-SW003-draft.docx
+============================================================
+
+[step 1/3] Fetching repository contents ...
+[ingestion] Connected to repo: dexcom-inc/horizon-adk (default branch: main) (subdir: apps/horizon-health-coach)
+[ingestion]   [overview        ] AGENTS.md (15,203 bytes)
+[ingestion]   [overview        ] README.md (14,407 bytes)
+[ingestion]   [bdd_tests       ] features/agent_concurrent_phase.feature (7,636 bytes)
+[ingestion]   [bdd_tests       ] features/agent_data_analysis.feature (16,678 bytes)
+[ingestion]   [bdd_tests       ] features/agent_direct_tool.feature (4,608 bytes)
+[ingestion]   [bdd_tests       ] features/agent_education.feature (1,339 bytes)
+[ingestion]   [bdd_tests       ] features/agent_exit_gate.feature (6,804 bytes)
+[ingestion]   [bdd_tests       ] features/agent_guardrails.feature (6,956 bytes)
+[ingestion]   [bdd_tests       ] features/agent_meal_analysis.feature (3,174 bytes)
+[ingestion]   [bdd_tests       ] features/agent_nutrition.feature (3,065 bytes)
+[ingestion]   [bdd_tests       ] features/agent_pattern_analysis.feature (9,685 bytes)
+[ingestion]   [bdd_tests       ] features/agent_thinking_config.feature (1,193 bytes)
+[ingestion]   [bdd_tests       ] features/callback_audit.feature (11,789 bytes)
+[ingestion]   [bdd_tests       ] features/callback_formatting.feature (15,508 bytes)
+[ingestion]   [bdd_tests       ] features/callback_guardrails.feature (34,060 bytes)
+[ingestion]   [bdd_tests       ] features/callback_state.feature (9,853 bytes)
+[ingestion]   [bdd_tests       ] features/callback_tool_passthrough.feature (2,307 bytes)
+[ingestion]   [bdd_tests       ] features/tool_data_analysis.feature (26,390 bytes)
+[ingestion]   [bdd_tests       ] features/tool_glucose_availability.feature (1,345 bytes)
+[ingestion]   [bdd_tests       ] features/tool_pattern_analysis.feature (26,319 bytes)
+[ingestion]   [bdd_tests       ] features/tool_question_answering.feature (2,000 bytes)
+[ingestion]   [bdd_tests       ] features/util_calculations.feature (1,774 bytes)
+[ingestion]   [bdd_tests       ] features/util_citations.feature (22,614 bytes)
+[ingestion]   [bdd_tests       ] features/util_memory.feature (16,521 bytes)
+[ingestion]   [bdd_tests       ] features/util_rounding.feature (9,106 bytes)
+[ingestion]   [bdd_tests       ] features/util_tool_output_truncation.feature (9,024 bytes)
+[ingestion]   [bdd_tests       ] features/util_user_profile.feature (4,688 bytes)
+[ingestion]   [bdd_tests       ] features/workflow_concurrent.feature (2,559 bytes)
+[ingestion]   [bdd_tests       ] features/workflow_e2e.feature (10,629 bytes)
+[ingestion]   [bdd_tests       ] features/workflow_fallback.feature (3,485 bytes)
+[ingestion]   [bdd_tests       ] features/workflow_parallel.feature (9,890 bytes)
+[ingestion]   [bdd_tests       ] features/workflow_rerouter.feature (5,187 bytes)
+[ingestion]   [bdd_tests       ] features/workflow_response.feature (3,504 bytes)
+[ingestion]   [bdd_tests       ] features/workflow_rewrite.feature (3,373 bytes)
+[ingestion]   [bdd_tests       ] features/workflow_router.feature (4,358 bytes)
+[ingestion]   [bdd_tests       ] features/workflow_state.feature (2,366 bytes)
+[ingestion]   [agents          ] health_coach_app/agent.py (5,914 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/__init__.py (0 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/pipeline/__init__.py (0 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/pipeline/concurrent_phase/__init__.py (0 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/pipeline/concurrent_phase/agent.py (14,538 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/pipeline/exit_gate/__init__.py (0 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/pipeline/exit_gate/agent.py (9,253 bytes)
+[ingestion]   [guardrails      ] health_coach_app/agents/pipeline/guardrails/__init__.py (0 bytes)
+[ingestion]   [guardrails      ] health_coach_app/agents/pipeline/guardrails/agent.py (11,806 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/task_agent_descriptions.py (5,335 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/data_analysis/agent.py (1,799 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/data_analysis/prompt.py (24,209 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/data_analysis/tools.py (44,549 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/direct_tool_agent.py (9,857 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/education/agent.py (684 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/education/prompt.py (406 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/meal_analysis/agent.py (1,020 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/meal_analysis/prompt.py (1,084 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/nutrition/agent.py (993 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/nutrition/prompt.py (346 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/pattern_analysis/multivariate/agent.py (1,519 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/pattern_analysis/multivariate/prompt.py (7,333 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/pattern_analysis/preprocessing.py (9,773 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/pattern_analysis/tools.py (28,193 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/pattern_analysis/univariate/agent.py (1,347 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/pattern_analysis/univariate/prompt.py (5,551 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/fallback/agent.py (848 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/fallback/prompt.py (2,212 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/parallel_executor/agent.py (16,548 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/rerouter/agent.py (1,164 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/rerouter/prompt.py (10,635 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/response/agent.py (1,206 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/response/callbacks.py (2,199 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/response/prompt.py (6,165 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/rewrite/__init__.py (0 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/rewrite/agent.py (1,005 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/rewrite/callbacks.py (6,654 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/rewrite/prompt.py (2,323 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/router/agent.py (1,792 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/router/callbacks.py (1,391 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/router/prompt.py (8,239 bytes)
+[ingestion]   [audit           ] health_coach_app/audit.py (17,739 bytes)
+[ingestion]   [models_constants] health_coach_app/constants/__init__.py (0 bytes)
+[ingestion]   [models_constants] health_coach_app/constants/parameters.py (7,967 bytes)
+[ingestion]   [guardrails      ] health_coach_app/guardrails/callbacks.py (38,614 bytes)
+[ingestion]   [guardrails      ] health_coach_app/guardrails/models.py (2,352 bytes)
+[ingestion]   [guardrails      ] health_coach_app/guardrails/prompts.py (13,378 bytes)
+[ingestion]   [guardrails      ] health_coach_app/guardrails/utils.py (7,116 bytes)
+[ingestion]   [models_constants] health_coach_app/models.py (1,187 bytes)
+[ingestion]   [tools           ] health_coach_app/tools/__init__.py (0 bytes)
+[ingestion]   [tools           ] health_coach_app/tools/artifacts.py (1,632 bytes)
+[ingestion]   [tools           ] health_coach_app/tools/calculations.py (2,149 bytes)
+[ingestion]   [tools           ] health_coach_app/tools/educator.py (4,864 bytes)
+[ingestion]   [tools           ] health_coach_app/tools/educator_functions/answer.py (16,781 bytes)
+[ingestion]   [tools           ] health_coach_app/tools/educator_functions/citations.py (20,950 bytes)
+[ingestion]   [tools           ] health_coach_app/tools/gcs.py (3,277 bytes)
+[ingestion]   [tools           ] health_coach_app/tools/glucose_availability.py (1,259 bytes)
+[ingestion]   [tools           ] health_coach_app/tools/macros.py (4,785 bytes)
+[ingestion]   [tools           ] health_coach_app/tools/meals.py (4,089 bytes)
+[ingestion]   [tools           ] health_coach_app/tools/menus.py (2,318 bytes)
+[ingestion]   [dependencies    ] pyproject.toml (1,911 bytes)
+[ingestion] Done. Fetched 97 files, skipped 683.
+
+[step 2/3] Generating SDS sections via gemini-2.5-pro (Vertex AI) ...
+[generator] Building source contexts ...
+[context_builder] Section 1: 2 files, ~7,317 tokens
+[context_builder] Section 2: 2 files, ~7,317 tokens
+[context_builder] Section 3: 3 files, ~7,803 tokens
+[context_builder] Section 4: 44 files, ~69,280 tokens
+[context_builder] Section 5: 41 files, ~66,950 tokens
+[context_builder] Section 6.1: 44 files, ~69,280 tokens
+[context_builder] Section 6.2: 17 files, ~25,821 tokens
+[context_builder] Section 6.3.1: 76 files, ~137,343 tokens
+[context_builder] Section 6.3.2: 76 files, ~137,343 tokens
+[context_builder] Section 6.3.3: 53 files, ~77,650 tokens
+[context_builder] Section 6.3.4: 42 files, ~61,963 tokens
+[context_builder] Section 6.3.5: 42 files, ~61,963 tokens
+[context_builder] Section 6.3.6: 43 files, ~96,044 tokens
+[context_builder] Section 6.3.7: 48 files, ~80,297 tokens
+[context_builder] Section 6.3.8: 44 files, ~69,280 tokens
+[context_builder] Section 6.3.9: 53 files, ~77,650 tokens
+[context_builder] Section 6.3.10: 42 files, ~61,963 tokens
+[context_builder] Section 6.3.11: 40 files, ~64,077 tokens
+[context_builder] Section 6.4: 11 files, ~27,982 tokens
+[context_builder] Section 6.5: 12 files, ~32,426 tokens
+[generator] Generating section 1: Purpose ...
+[generator]   → 235 chars of prose
+[generator] Generating section 2: Scope ...
+[generator]   → 448 chars of prose
+[generator] Generating section 3: References ...
+[generator]   → 21 table rows
+[generator] Generating section 4: Definitions ...
+[generator]   → 19 table rows
+[generator] Generating section 5: Overview ...
+[generator]   → 2770 chars of prose
+[generator] Generating section 6: Design ...
+[generator]   → 123 chars of prose
+[generator] Generating section 6.1: Software Components ...
+[generator]   → 10684 chars of prose
+[generator] Generating section 6.2: Software Integrations ...
+[generator]   → 5787 chars of prose
+[generator] Generating section 6.3.1: Query Routing and Classification ...
+[generator]   → 2758 chars of prose
+[generator] Generating section 6.3.2: Two-Pass Parallel Execution ...
+[generator]   → 3054 chars of prose
+[generator] Generating section 6.3.3: Task Agents ...
+[generator]   → 6 table rows
+[generator] Generating section 6.3.4: Response Synthesis ...
+[generator]   → 2084 chars of prose
+[generator] Generating section 6.3.5: Workflow Agents Summary ...
+[generator]   → 13 table rows
+[generator] Generating section 6.3.6: Guardrail System ...
+[generator]   → 4973 chars of prose
+[generator] Generating section 6.3.7: Exit Gate Decision Logic ...
+[generator]   → 2671 chars of prose
+[generator] Generating section 6.3.8: State Management ...
+[generator]   → 36 table rows
+[generator] Generating section 6.3.9: Tool Implementations ...
+[generator]   → 34 table rows
+[generator] Generating section 6.3.10: Conversation Memory ...
+[generator]   → 1848 chars of prose
+[generator] Generating section 6.3.11: Audit Trail ...
+[generator]   → 4526 chars of prose
+[generator] Generating section 6.4: Design Principles for Ethical and Responsible AI Use ...
+[generator]   → 3494 chars of prose
+[generator] Generating section 6.5: Security and Privacy ...
+[generator]   → 4174 chars of prose
+[generator] Done. Generated 23 section(s).
+
+[step 3/3] Building .docx document ...
+[document_builder] Saved: /Users/jianhuache/Downloads/sds_gen/output/SDS-SW003-draft.docx
+
+✓ Done. Output: output/SDS-SW003-draft.docx
+

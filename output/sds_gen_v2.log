@@ -1,0 +1,195 @@
+
+============================================================
+  SDS Generator
+  Repo     : dexcom-inc/horizon-adk  (apps/horizon-health-coach)
+  Software : SW003 Horizon Health Coach
+  Project  : dp-experimental  Location: us-central1
+  Model    : gemini-2.5-pro
+  Output   : output/SDS-SW003-v2.docx
+============================================================
+
+[step 1/3] Fetching repository contents ...
+[ingestion] Connected to repo: dexcom-inc/horizon-adk (branch: main) (subdir: apps/horizon-health-coach)
+[ingestion]   [overview        ] AGENTS.md (15,203 bytes)
+[ingestion]   [overview        ] README.md (14,407 bytes)
+[ingestion]   [bdd_tests       ] features/agent_concurrent_phase.feature (7,636 bytes)
+[ingestion]   [bdd_tests       ] features/agent_data_analysis.feature (16,678 bytes)
+[ingestion]   [bdd_tests       ] features/agent_direct_tool.feature (4,608 bytes)
+[ingestion]   [bdd_tests       ] features/agent_education.feature (1,339 bytes)
+[ingestion]   [bdd_tests       ] features/agent_exit_gate.feature (6,804 bytes)
+[ingestion]   [bdd_tests       ] features/agent_guardrails.feature (6,956 bytes)
+[ingestion]   [bdd_tests       ] features/agent_meal_analysis.feature (3,174 bytes)
+[ingestion]   [bdd_tests       ] features/agent_nutrition.feature (3,065 bytes)
+[ingestion]   [bdd_tests       ] features/agent_pattern_analysis.feature (9,685 bytes)
+[ingestion]   [bdd_tests       ] features/agent_thinking_config.feature (1,193 bytes)
+[ingestion]   [bdd_tests       ] features/callback_audit.feature (11,789 bytes)
+[ingestion]   [bdd_tests       ] features/callback_formatting.feature (15,508 bytes)
+[ingestion]   [bdd_tests       ] features/callback_guardrails.feature (34,060 bytes)
+[ingestion]   [bdd_tests       ] features/callback_state.feature (9,853 bytes)
+[ingestion]   [bdd_tests       ] features/callback_tool_passthrough.feature (2,307 bytes)
+[ingestion]   [bdd_tests       ] features/tool_data_analysis.feature (26,390 bytes)
+[ingestion]   [bdd_tests       ] features/tool_glucose_availability.feature (1,345 bytes)
+[ingestion]   [bdd_tests       ] features/tool_pattern_analysis.feature (26,319 bytes)
+[ingestion]   [bdd_tests       ] features/tool_question_answering.feature (2,000 bytes)
+[ingestion]   [bdd_tests       ] features/util_calculations.feature (1,774 bytes)
+[ingestion]   [bdd_tests       ] features/util_citations.feature (22,614 bytes)
+[ingestion]   [bdd_tests       ] features/util_memory.feature (16,521 bytes)
+[ingestion]   [bdd_tests       ] features/util_rounding.feature (9,106 bytes)
+[ingestion]   [bdd_tests       ] features/util_tool_output_truncation.feature (9,024 bytes)
+[ingestion]   [bdd_tests       ] features/util_user_profile.feature (4,688 bytes)
+[ingestion]   [bdd_tests       ] features/workflow_concurrent.feature (2,559 bytes)
+[ingestion]   [bdd_tests       ] features/workflow_e2e.feature (10,629 bytes)
+[ingestion]   [bdd_tests       ] features/workflow_fallback.feature (3,485 bytes)
+[ingestion]   [bdd_tests       ] features/workflow_parallel.feature (9,890 bytes)
+[ingestion]   [bdd_tests       ] features/workflow_rerouter.feature (5,187 bytes)
+[ingestion]   [bdd_tests       ] features/workflow_response.feature (3,504 bytes)
+[ingestion]   [bdd_tests       ] features/workflow_rewrite.feature (3,373 bytes)
+[ingestion]   [bdd_tests       ] features/workflow_router.feature (4,358 bytes)
+[ingestion]   [bdd_tests       ] features/workflow_state.feature (2,366 bytes)
+[ingestion]   [agents          ] health_coach_app/agent.py (5,914 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/__init__.py (0 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/pipeline/__init__.py (0 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/pipeline/concurrent_phase/__init__.py (0 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/pipeline/concurrent_phase/agent.py (14,538 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/pipeline/exit_gate/__init__.py (0 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/pipeline/exit_gate/agent.py (9,253 bytes)
+[ingestion]   [guardrails      ] health_coach_app/agents/pipeline/guardrails/__init__.py (0 bytes)
+[ingestion]   [guardrails      ] health_coach_app/agents/pipeline/guardrails/agent.py (11,806 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/task_agent_descriptions.py (5,335 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/data_analysis/agent.py (1,799 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/data_analysis/prompt.py (24,209 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/data_analysis/tools.py (44,549 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/direct_tool_agent.py (9,857 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/education/agent.py (684 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/education/prompt.py (406 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/meal_analysis/agent.py (1,020 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/meal_analysis/prompt.py (1,084 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/nutrition/agent.py (993 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/nutrition/prompt.py (346 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/pattern_analysis/multivariate/agent.py (1,519 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/pattern_analysis/multivariate/prompt.py (7,333 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/pattern_analysis/preprocessing.py (9,773 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/pattern_analysis/tools.py (28,193 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/pattern_analysis/univariate/agent.py (1,347 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/tasks/pattern_analysis/univariate/prompt.py (5,551 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/fallback/agent.py (848 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/fallback/prompt.py (2,212 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/parallel_executor/agent.py (16,548 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/rerouter/agent.py (1,164 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/rerouter/prompt.py (10,635 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/response/agent.py (1,206 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/response/callbacks.py (2,199 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/response/prompt.py (6,165 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/rewrite/__init__.py (0 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/rewrite/agent.py (1,005 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/rewrite/callbacks.py (6,654 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/rewrite/prompt.py (2,323 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/router/agent.py (1,792 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/router/callbacks.py (1,391 bytes)
+[ingestion]   [agents          ] health_coach_app/agents/workflow/router/prompt.py (8,239 bytes)
+[ingestion]   [audit           ] health_coach_app/audit.py (17,739 bytes)
+[ingestion]   [models_constants] health_coach_app/constants/__init__.py (0 bytes)
+[ingestion]   [models_constants] health_coach_app/constants/parameters.py (7,967 bytes)
+[ingestion]   [guardrails      ] health_coach_app/guardrails/callbacks.py (38,614 bytes)
+[ingestion]   [guardrails      ] health_coach_app/guardrails/models.py (2,352 bytes)
+[ingestion]   [guardrails      ] health_coach_app/guardrails/prompts.py (13,378 bytes)
+[ingestion]   [guardrails      ] health_coach_app/guardrails/utils.py (7,116 bytes)
+[ingestion]   [models_constants] health_coach_app/models.py (1,187 bytes)
+[ingestion]   [tools           ] health_coach_app/tools/__init__.py (0 bytes)
+[ingestion]   [tools           ] health_coach_app/tools/artifacts.py (1,632 bytes)
+[ingestion]   [tools           ] health_coach_app/tools/calculations.py (2,149 bytes)
+[ingestion]   [tools           ] health_coach_app/tools/educator.py (4,864 bytes)
+[ingestion]   [tools           ] health_coach_app/tools/educator_functions/answer.py (16,781 bytes)
+[ingestion]   [tools           ] health_coach_app/tools/educator_functions/citations.py (20,950 bytes)
+[ingestion]   [tools           ] health_coach_app/tools/gcs.py (3,277 bytes)
+[ingestion]   [tools           ] health_coach_app/tools/glucose_availability.py (1,259 bytes)
+[ingestion]   [tools           ] health_coach_app/tools/macros.py (4,785 bytes)
+[ingestion]   [tools           ] health_coach_app/tools/meals.py (4,089 bytes)
+[ingestion]   [tools           ] health_coach_app/tools/menus.py (2,318 bytes)
+[ingestion]   [dependencies    ] pyproject.toml (1,911 bytes)
+[ingestion] Done. Fetched 97 files, skipped 683.
+
+[step 2/3] Generating SDS sections via gemini-2.5-pro (Vertex AI) ...
+[generator] Building source contexts ...
+[context_builder] Section 1: 2 files, ~7,317 tokens
+[context_builder] Section 2: 2 files, ~7,317 tokens
+[context_builder] Section 3: 3 files, ~7,803 tokens
+[context_builder] Section 4: 44 files, ~69,280 tokens
+[context_builder] Section 5: 41 files, ~66,950 tokens
+[context_builder] Section 6.1: 44 files, ~69,280 tokens
+[context_builder] Section 6.2: 17 files, ~25,821 tokens
+[context_builder] Section 6.3.1: 76 files, ~137,343 tokens
+[context_builder] Section 6.3.2: 76 files, ~137,343 tokens
+[context_builder] Section 6.3.3: 53 files, ~77,650 tokens
+[context_builder] Section 6.3.4: 42 files, ~61,963 tokens
+[context_builder] Section 6.3.5: 42 files, ~61,963 tokens
+[context_builder] Section 6.3.6: 43 files, ~96,044 tokens
+[context_builder] Section 6.3.7: 48 files, ~80,297 tokens
+[context_builder] Section 6.3.8: 44 files, ~69,280 tokens
+[context_builder] Section 6.3.9: 53 files, ~77,650 tokens
+[context_builder] Section 6.3.10: 42 files, ~61,963 tokens
+[context_builder] Section 6.3.11: 40 files, ~64,077 tokens
+[context_builder] Section 6.4: 11 files, ~27,982 tokens
+[context_builder] Section 6.5: 12 files, ~32,426 tokens
+[generator] Generating section 1: Purpose ...
+Traceback (most recent call last):
+  File "/Users/jianhuache/Downloads/sds_gen/sds_gen.py", line 317, in <module>
+    main()
+  File "/Users/jianhuache/Downloads/sds_gen/sds_gen.py", line 288, in main
+    results = generate_all_sections(
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jianhuache/Downloads/sds_gen/generator.py", line 260, in generate_all_sections
+    result = generate_section(
+             ^^^^^^^^^^^^^^^^^
+  File "/Users/jianhuache/Downloads/sds_gen/generator.py", line 188, in generate_section
+    response = client.models.generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jianhuache/.pyenv/versions/3.11.0/lib/python3.11/site-packages/google/genai/models.py", line 5864, in generate_content
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jianhuache/.pyenv/versions/3.11.0/lib/python3.11/site-packages/google/genai/models.py", line 4526, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jianhuache/.pyenv/versions/3.11.0/lib/python3.11/site-packages/google/genai/_api_client.py", line 1402, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jianhuache/.pyenv/versions/3.11.0/lib/python3.11/site-packages/google/genai/_api_client.py", line 1238, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jianhuache/.pyenv/versions/3.11.0/lib/python3.11/site-packages/tenacity/__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jianhuache/.pyenv/versions/3.11.0/lib/python3.11/site-packages/tenacity/__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Users/jianhuache/.pyenv/versions/3.11.0/lib/python3.11/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/Users/jianhuache/.pyenv/versions/3.11.0/lib/python3.11/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jianhuache/.pyenv/versions/3.11.0/lib/python3.11/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/jianhuache/.pyenv/versions/3.11.0/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/Users/jianhuache/.pyenv/versions/3.11.0/lib/python3.11/site-packages/tenacity/__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Users/jianhuache/.pyenv/versions/3.11.0/lib/python3.11/site-packages/google/genai/_api_client.py", line 1181, in _request_once
+    http_request.headers['Authorization'] = f'Bearer {self._access_token()}'
+                                                      ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jianhuache/.pyenv/versions/3.11.0/lib/python3.11/site-packages/google/genai/_api_client.py", line 1014, in _access_token
+    return get_token_from_credentials(self, self._credentials)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jianhuache/.pyenv/versions/3.11.0/lib/python3.11/site-packages/google/genai/_api_client.py", line 1997, in get_token_from_credentials
+    refresh_auth(credentials)
+  File "/Users/jianhuache/.pyenv/versions/3.11.0/lib/python3.11/site-packages/google/genai/_api_client.py", line 208, in refresh_auth
+    credentials.refresh(Request())  # type: ignore[no-untyped-call]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jianhuache/.pyenv/versions/3.11.0/lib/python3.11/site-packages/google/oauth2/credentials.py", line 412, in refresh
+    ) = reauth.refresh_grant(
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jianhuache/.pyenv/versions/3.11.0/lib/python3.11/site-packages/google/oauth2/reauth.py", line 353, in refresh_grant
+    raise exceptions.RefreshError(
+google.auth.exceptions.RefreshError: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate.
